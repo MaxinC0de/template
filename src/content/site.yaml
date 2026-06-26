@@ -1,0 +1,63 @@
+siteName: Studio Lumière
+theme: ocean
+contactEmail: contact@example.com
+contactUseForm: false
+sections:
+  - discriminant: hero
+    value:
+      enabled: true
+      variant: centered
+      badge: Site vitrine
+      title: Capturer l'instant, sublimer l'émotion
+      subtitle: Photographe portrait & événementiel — Paris & Île-de-France
+      ctaLabel: Demander un devis
+  - discriminant: services
+    value:
+      enabled: true
+      variant: cards-3
+      title: Services
+      items:
+        - title: Portrait
+          description: Séances studio ou extérieur, lumière naturelle.
+        - title: Mariage
+          description: Reportage complet, du préparatif à la soirée.
+        - title: Événementiel
+          description: Corporate, conférences, soirées privées.
+  - discriminant: gallery
+    value:
+      enabled: true
+      variant: grid
+      title: Galerie
+      items:
+        - alt: Portrait femme
+          image: 01-portrait.jpg
+        - alt: Portrait homme
+          image: 02-portrait.jpg
+        - alt: Mariage
+          image: 03-wedding.jpg
+        - alt: Couple mariage
+          image: 04-wedding.jpg
+        - alt: Événement corporate
+          image: 05-event.jpg
+        - alt: Groupe amis
+          image: 06-group.jpg
+  - discriminant: about
+    value:
+      enabled: true
+      variant: centered
+      title: À propos
+      description: >-
+        Photographe passionné depuis 8 ans. J'accompagne particuliers et
+        professionnels pour des images naturelles et intemporelles.
+  - discriminant: contact
+    value:
+      enabled: true
+      variant: email
+      title: Contact
+      description: Décrivez votre projet — réponse sous 24 h.
+      ctaLabel: Écrire par email
+footer:
+  copyright: © Studio Lumière
+  showCredit: false
+  creditLabel: ""
+  creditUrl: ""
